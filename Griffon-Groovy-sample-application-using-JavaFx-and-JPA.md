@@ -1,4 +1,4 @@
-This is just a tutorial application. It is quite basic and simple contact manager.
+This is just a tutorial application. It is a quite basic and simple contact manager.
 
 My goals are:
 * learn Groovy
