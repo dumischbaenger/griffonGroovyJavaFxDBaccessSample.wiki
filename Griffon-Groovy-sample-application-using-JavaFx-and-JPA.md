@@ -14,3 +14,5 @@ The first thing was to get the IDE up and running. I use eclipse so it was no pe
 > Version: Oxygen.2 Release (4.7.2)
 
 The Groovy plugin for eclipse is here https://github.com/groovy/groovy-eclipse/wiki available.
+
+Attention! There is a [regression](https://github.com/groovy/groovy-eclipse/issues/370) with greclipse and buildship (gradle plugin) at the moment (2018-07-24).
