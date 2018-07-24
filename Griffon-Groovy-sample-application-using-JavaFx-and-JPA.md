@@ -1,6 +1,6 @@
-This is just a tutorial application. It is manages contacts.
+This is just a tutorial application. It is quite basic and simple contact manager.
 
-My goals were
+My goals are:
 * learn Groovy
 * learn JavaFX 
 * learn the Griffon framework
@@ -9,7 +9,7 @@ My goals were
 
 # Preparations
 
-The first thing was to get the IDE up and running. I use eclipse so it was no perfect "works out of the box" experience.
+The first thing is to get the IDE up and running. I use eclipse so there is no perfect "works out of the box" experience.
 
 > Eclipse IDE for Java Developers
 > Version: Oxygen.2 Release (4.7.2)
