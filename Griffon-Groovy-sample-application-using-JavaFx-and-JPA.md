@@ -59,4 +59,7 @@ systemProp {
 bintrayRepositories = [ 
     'griffon/griffon-lazybones-templates',
     'pledbrook/lazybones-templates'
-]```
+]
+```
+
+blabla
