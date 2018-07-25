@@ -44,19 +44,19 @@ Install Lazybones with sdkman:
 ### Configuration
 
 Lazybones needs extra proxy settings. Apart from that it needs the URL to find the griffon templates. You can enter this information in  "$HOME/.lazybones/config.groovy":
+```
+systemProp {
+    http {
+        proxyHost = "proxy"
+        proxyPort = 3128
+    }   
+    https {
+        proxyHost = "proxy"
+        proxyPort = 3128
+    }
+}
 
-`systemProp {`
-    `http {`
-        `proxyHost = "proxy"`
-        `proxyPort = 3128`
-    `}   `
-    `https {`
-        `proxyHost = "proxy"`
-        `proxyPort = 3128`
-    `}   `
-`}`
-
-`bintrayRepositories = [ `
-    `'griffon/griffon-lazybones-templates',`
-    `'pledbrook/lazybones-templates'`
-`]`
+bintrayRepositories = [ 
+    'griffon/griffon-lazybones-templates',
+    'pledbrook/lazybones-templates'
+]```
