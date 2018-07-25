@@ -30,4 +30,33 @@ BTW: Sdkman supports a bunch of other tools as they are: Gradle, Grails, ...
 
 ## lazybones
 
-Lazybones is a project and code generator for different tools and frameworks. You can install it with sdkman.
+[Lazybones](https://github.com/pledbrook/lazybones) is a project and code generator for different tools and frameworks. You can install it with sdkman.
+
+
+
+### Installation
+
+Install Lazybones with sdkman:
+
+`sdk install lazybones 0.8.3`
+
+
+### Configuration
+
+Lazybones needs extra proxy settings. Apart from that it needs the URL to find the griffon templates. You can enter this information in  "$HOME/.lazybones/config.groovy":
+
+`systemProp {`
+    `http {`
+        `proxyHost = "proxy"`
+        `proxyPort = 3128`
+    `}   `
+    `https {`
+        `proxyHost = "proxy"`
+        `proxyPort = 3128`
+    `}   `
+`}`
+
+`bintrayRepositories = [ `
+    `'griffon/griffon-lazybones-templates',`
+    `'pledbrook/lazybones-templates'`
+`]`
