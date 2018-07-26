@@ -106,8 +106,9 @@ lazybones generate artifact::mvcgroup
 
 ### Import project
 
-Projekt mit File, Open Project from Filesystem öffnen. Danach noch im Groovy Quellcode folgendes hinzufügen:
+Import project with file, open project from file system. Eclipse will show you some syntax errors regarding controller and model classes. 
 
+To avoid this:
 * Controller must inherit from AbstractGriffonController 
 * Models must inherit from AbstractGriffonModel 
 
@@ -117,7 +118,7 @@ Eclipse does not automatically allow access to classes of ifxrt.jar. You have to
 
 Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
 
-### APT 
+### APT Annotation Processing Tool
 
 
 In den  Projekteinstellungen muss für den Java Compiler APT (Annotation Processing Tool) aktiviert werden.
