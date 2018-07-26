@@ -120,10 +120,9 @@ Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
 
 ### APT Annotation Processing Tool
 
+Now you have to activate APT. You can enable it in the project settings dialogue section annotation processing.
 
-In den  Projekteinstellungen muss für den Java Compiler APT (Annotation Processing Tool) aktiviert werden.
-
-Darüber hinaus müssen in den Java Compiler Einstellungen, Annotation Processing, Factory Path der Pfad zu foldenden Jar - Dateien angegeben werden:
+Additionally you have to add some jar files to the factory path:
 
 * griffon-groovy-compile-...jar"
 * griffon-core-compile-...jar"
