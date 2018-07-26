@@ -84,7 +84,7 @@ gradle wrapper
 Add eclipse plugin to build.gradle, then create eclipse project files with:
 
 ```
- -gradle eclipse-
+apply plugin: 'eclipse'
 ```
 
 h3. Create MVCGroup
@@ -101,24 +101,24 @@ or more direct
 lazybones generate artifact::mvcgroup
 ```
 
-Dann MVCGroup auswählen.
 
-h3. Eclipse
+## Eclipse
 
-h4. Projekt importieren
+### Import project
 
 Projekt mit File, Open Project from Filesystem öffnen. Danach noch im Groovy Quellcode folgendes hinzufügen:
 
-* Controller müssen von AbstractGriffonController abgeleitet werden
-* Modele müssen von AbstractGriffonModel abgeleitet werden
+* Controller must inherit from AbstractGriffonController 
+* Models must inherit from AbstractGriffonModel 
 
-h4. JRE Access Rules
+### JRE Access Rules
 
-In Eclipse kann nicht automatisch auf die Klassen der Jar Datei jfxrt.jar zugegriffen werden. Dazu muss in den Projecteinstellungen, Build Path, Libraries, JRE eine Access Rule angelegt werden, die den Zugriff auf die Klassen in @"javafx/**"@ erlaubt
+Eclipse does not automatically allow access to classes of ifxrt.jar. You have to add an access rule. Go to project settings, build path, libraries, JRE and add an access rule that allows access for `javafx/**`.
 
-Siehe https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
+Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
 
-h4. APT 
+### APT 
+
 
 In den  Projekteinstellungen muss für den Java Compiler APT (Annotation Processing Tool) aktiviert werden.
 
