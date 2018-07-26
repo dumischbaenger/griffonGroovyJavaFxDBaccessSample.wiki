@@ -67,7 +67,7 @@ bintrayRepositories = [
 
 ## Create Project
 
-Go to your workspace directory and call lazybones
+Go to your eclipse workspace directory and call lazybones
 
 ```
 lazybones create griffon-javafx-groovy groovyGriffonSample
@@ -90,6 +90,8 @@ apply plugin: 'eclipse'
 h3. Create MVCGroup
 
 This is not necessary for the first test I just want to demonstrate how lazybones works.
+
+In the project directory  call
 
 ```
 lazybones generate artifact
