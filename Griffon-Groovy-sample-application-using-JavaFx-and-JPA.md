@@ -69,13 +69,13 @@ bintrayRepositories = [
 
 Go to your workspace directory and call lazybones
 
-´´´
+```
 lazybones create griffon-javafx-groovy groovyGriffonSample
 ```
 
 Change directory to groovyGriffonSample and call this instructions:
 
-´´´
+```
 rm pom.xml
 gradle run
 gradle wrapper
@@ -83,7 +83,7 @@ gradle wrapper
 
 Add eclipse plugin to build.gradle, then create eclipse project files with:
 
-´´´
+```
  -gradle eclipse-
 ```
 
@@ -91,13 +91,13 @@ h3. Create MVCGroup
 
 This is not necessary for the first test I just want to demonstrate how lazybones works.
 
-´´´
+```
 lazybones generate artifact
 ```
 
 or more direct
 
-´´´
+```
 lazybones generate artifact::mvcgroup
 ```
 
