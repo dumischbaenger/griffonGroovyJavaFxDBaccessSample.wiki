@@ -122,7 +122,7 @@ Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
 
 Now you have to activate APT. You can enable it in the project settings dialogue section annotation processing.
 
-Additionally you have to add some jar files to the factory path:
+Additionally you have to add some jar files to the factory path at the same section:
 
 * griffon-groovy-compile-...jar"
 * griffon-core-compile-...jar"
