@@ -62,4 +62,69 @@ bintrayRepositories = [
 ]
 ```
 
-blabla
+# First test - create griffon project from scratch
+
+
+## Create Project
+
+Go to your workspace directory and call lazybones
+
+´´´
+lazybones create griffon-javafx-groovy groovyGriffonSample
+```
+
+Change directory to groovyGriffonSample and call this instructions:
+
+´´´
+rm pom.xml
+gradle run
+gradle wrapper
+```
+
+Add eclipse plugin to build.gradle, then create eclipse project files with:
+
+´´´
+ -gradle eclipse-
+```
+
+h3. Create MVCGroup
+
+This is not necessary for the first test I just want to demonstrate how lazybones works.
+
+´´´
+lazybones generate artifact
+```
+
+or more direct
+
+´´´
+lazybones generate artifact::mvcgroup
+```
+
+Dann MVCGroup auswählen.
+
+h3. Eclipse
+
+h4. Projekt importieren
+
+Projekt mit File, Open Project from Filesystem öffnen. Danach noch im Groovy Quellcode folgendes hinzufügen:
+
+* Controller müssen von AbstractGriffonController abgeleitet werden
+* Modele müssen von AbstractGriffonModel abgeleitet werden
+
+h4. JRE Access Rules
+
+In Eclipse kann nicht automatisch auf die Klassen der Jar Datei jfxrt.jar zugegriffen werden. Dazu muss in den Projecteinstellungen, Build Path, Libraries, JRE eine Access Rule angelegt werden, die den Zugriff auf die Klassen in @"javafx/**"@ erlaubt
+
+Siehe https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
+
+h4. APT 
+
+In den  Projekteinstellungen muss für den Java Compiler APT (Annotation Processing Tool) aktiviert werden.
+
+Darüber hinaus müssen in den Java Compiler Einstellungen, Annotation Processing, Factory Path der Pfad zu foldenden Jar - Dateien angegeben werden:
+
+* griffon-groovy-compile-...jar"
+* griffon-core-compile-...jar"
+* jipsy-...jar
+* gipsy-...jar
