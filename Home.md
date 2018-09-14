@@ -69,40 +69,20 @@ bintrayRepositories = [
 
 Go to your eclipse workspace directory and call lazybones
 
+
 ```
 lazybones create griffon-javafx-groovy groovyGriffonSample
 ```
 
-Change directory to groovyGriffonSample and call this instructions:
+## Run Project
+
+Change directory to groovyGriffonSample and call this instruction:
 
 ```
-rm pom.xml
 gradle run
-gradle wrapper
 ```
 
-Add eclipse plugin to build.gradle, then create eclipse project files with:
-
-```
-apply plugin: 'eclipse'
-```
-
-h3. Create MVCGroup
-
-This is not necessary for the first test I just want to demonstrate how lazybones works.
-
-In the project directory  call
-
-```
-lazybones generate artifact
-```
-
-or more direct
-
-```
-lazybones generate artifact::mvcgroup
-```
-
+Now command line gradle builds the project and start the app.
 
 ## Eclipse
 
@@ -130,3 +110,19 @@ Additionally you have to add some jar files to the factory path at the same sect
 * griffon-core-compile-...jar"
 * jipsy-...jar
 * gipsy-...jar
+
+h3. Create MVCGroup
+
+This is not necessary for the first test I just want to demonstrate how lazybones works.
+
+In the project directory  call
+
+```
+lazybones generate artifact
+```
+
+or more direct
+
+```
+lazybones generate artifact::mvcgroup
+```
