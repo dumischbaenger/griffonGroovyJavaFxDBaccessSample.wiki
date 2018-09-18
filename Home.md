@@ -100,20 +100,21 @@ Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
 ### Syntax errors
 
 Eclipse has problems to "interpret" some of the annotations right and therefore shows some syntax errors. To avoid this:
-* Controller must inherit from AbstractGriffonController 
-* Models must inherit from AbstractGriffonModel 
+
+* ~~Controller must inherit from AbstractGriffonController~~
+* ~~Models must inherit from AbstractGriffonModel~~
 
 
-### APT Annotation Processing Tool
+### ~~APT Annotation Processing Tool~~
 
-Now you have to activate APT. You can enable it in the project settings dialogue section annotation processing.
+~~Now you have to activate APT. You can enable it in the project settings dialogue section annotation processing.~~
 
-Additionally you have to add some jar files to the factory path at the same section:
+~~Additionally you have to add some jar files to the factory path at the same section:~~
 
-* griffon-groovy-compile-...jar"
-* griffon-core-compile-...jar"
-* jipsy-...jar
-* gipsy-...jar
+* ~~griffon-groovy-compile-...jar"~~
+* ~~griffon-core-compile-...jar"~~
+* ~~jipsy-...jar~~
+* ~~gipsy-...jar~~
 
 
 
