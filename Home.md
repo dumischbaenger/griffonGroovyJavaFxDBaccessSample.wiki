@@ -88,17 +88,21 @@ Now command line gradle builds the project and start the app.
 
 ### Import project
 
-Import project with file, open project from file system. Eclipse will show you some syntax errors regarding controller and model classes. 
-
-To avoid this:
-* Controller must inherit from AbstractGriffonController 
-* Models must inherit from AbstractGriffonModel 
+Import project with menu file, import. Import as gradle project. Now you have to make some further steps to convert eclipse into a griffon compatible IDE.
 
 ### JRE Access Rules
 
-Eclipse does not automatically allow access to classes of ifxrt.jar. You have to add an access rule. Go to project settings, build path, libraries, JRE and add an access rule that allows access for `javafx/**`.
+Eclipse does not automatically allow access to classes of ifxrt.jar. You have to add an access rule. Go to project settings, build path, libraries, JRE (open this tree fragment) and add an access rule that allows access for `javafx/**`.
 
 Look here: https://stackoverflow.com/questions/22812488/using-javafx-in-jre-8
+
+
+### Syntax errors
+
+Eclipse has problems to "interpret" some of the annotations right and therefore shows some syntax errors. To avoid this:
+* Controller must inherit from AbstractGriffonController 
+* Models must inherit from AbstractGriffonModel 
+
 
 ### APT Annotation Processing Tool
 
@@ -111,11 +115,13 @@ Additionally you have to add some jar files to the factory path at the same sect
 * jipsy-...jar
 * gipsy-...jar
 
-h3. Create MVCGroup
 
-This is not necessary for the first test I just want to demonstrate how lazybones works.
 
-In the project directory  call
+h3. Create another MVCGroup
+
+This is not necessary for the first test. I just want to demonstrate how lazybones works.
+
+In the project directory  call:
 
 ```
 lazybones generate artifact
