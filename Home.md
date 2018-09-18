@@ -133,3 +133,9 @@ or more direct
 ```
 lazybones generate artifact::mvcgroup
 ```
+
+# Get started with this project
+
+* open git perspective
+* choose clone clone a git repository
+* enter URI
