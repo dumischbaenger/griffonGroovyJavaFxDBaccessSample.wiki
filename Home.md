@@ -136,6 +136,9 @@ lazybones generate artifact::mvcgroup
 
 # Get started with this project
 
+## check out 
+
 * open git perspective
 * choose clone clone a git repository
-* enter URI
+* enter URI https://github.com/dumischbaenger/griffonGroovyJavaFxDBaccessSample.git
+
